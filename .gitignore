@@ -1,0 +1,19 @@
+# Build artefakti
+build/
+dist/
+
+# Python keš
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Testovi (nisu deo javne portfolio verzije)
+tests/
+
+# Lokalne Claude Code postavke
+.claude/
+
+# Editor/OS
+.vscode/
+.idea/
+Thumbs.db
